@@ -1,0 +1,2202 @@
+{
+ "adrenalin_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:adrenaline_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp244_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:244",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g4": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g5": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g5",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g6": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g6",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "femurbraker": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:femurbraker",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "alpha_warhead": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate.com_-__ecret_aboratory__lpha_arhead_etonation_ew",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "omega_warhead1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate.com_-_anmade__ecret_ab_mega_arhead_etonation_equence",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "omega_warhead2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate.com_-_mega_arhead_etonation_equence_oncept_for_",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "coin": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:coin",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "chaos_theme": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:chaostheme",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generator_put": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:eneratorut",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scripted": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_1_1",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mtf1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_2",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain173": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_3",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gateascp106": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_4",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gatebwarhead": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_6",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gatebwarheadfailure": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_7",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mtf2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:2",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "containment_breach": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contbreach",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "blackout": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:lackout",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "airlock": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:irlock",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "lightswitch": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:ightwitch",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontaminationalarm2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:larm5",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp294use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:294use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp173escape": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_1",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp173containmentchamber": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp682escape": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2mate_mp3cut.net_5",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "lock": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:utton2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "m99reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:m99reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "m99reload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:m99reload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "p90reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:p90reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "akmreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:akmreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "akreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:akreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "akreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:akreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "crossvecreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:crossvecreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "crossvecreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:crossvecreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fspreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:fspreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "e11reload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:e11reload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "com15reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:om15reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "logicerreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:logicerreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "logicerreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:logicerreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "e11newshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:e11sr_firing",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "aknewshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:_iring",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fsp9newshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:9_iring",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "revolvershot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:revolvershot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "crossvecnewshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:crossvecfire",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "p90shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:gunshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp500use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:_500_se",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "e11reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:e11reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "drink": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:207_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sgreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:sgreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp1853_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:1853_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g34shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:particledisruptorshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "revolverreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:revolverreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fspreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:fspreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g34reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g34reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g34reload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g34reload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "akmshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:akmshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g36cshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g36cshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g36creload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g36creload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jailbird_swing": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:normal_swing",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "logicernewshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:logicernewshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mudstep": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:mudstep",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_crunch": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:candy_crunch",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_eat": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:candy_eat",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_chew": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:candy_chew",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp_sosat": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:muzhik-scp-sosat",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "ic_start": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:ic_start",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "ic_stop": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:ic_stop",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "ml_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:unlock",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontamination15minutes": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_15",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontamination5minutes": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_5",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontamination1minute": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_1",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontamination30seconds": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_countdown",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontamination10minutes": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_10",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "lczlockdown": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:decont_begun",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "warhead_cancel": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:anceled",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "heg_begin": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:heg_begin",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "heg_countdown": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:countdown",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fbg_explosion": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:electicalexplosion",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stunguncrack": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:tesla_crack",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sgshotnew": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:sgshotnew",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sgsound1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:sgsound1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sgsound2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:sgsound2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "elevator_moving": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:oving",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "elevator_moving_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:elevatormoving2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_grab": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:grab_candy",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "medkituse": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:edkit-se",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp173teleport": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2meta.com-scp-173-_teleport_-ambient-sound-_320-kbps_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp173fart": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:the_poopen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "anti-scp207_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2metacom-scpsl-anti-scp-207-audio-320-kbps_nd04ssns",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jbpreparing": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:jbpreparing",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jbspeedboostattack": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:jbspeedboostuse",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generators2activated": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:2generatorsengaged",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generator1activated": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:1generatorengaged",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generatorsallactivated": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:allgeneratorsengaged",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "overcharge": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:overcharge",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "backinoperationalmode": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:backinoperationalmode",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "bouncyballs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:bouncyballs",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jinglebells": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:jinglebells",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "xmasmtf": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:xmasmtf",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generatorwarn": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:generatorwarn",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "endingci": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:ci",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "handscannerconfirm": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scanneruse1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "handscannerdenied": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scanneruse2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "checkpointopen": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:doorcheckpoint",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "emptygun": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:emptygun",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "m99newshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:m99newshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a7reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:a7reload-audiotrimmer.com",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a7reload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:a7reload1853-audiotrimmer.com",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:glshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:glreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:glreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "metalpipefall": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2meta.com-metal-pipe-falling-sound-effect_loud_-_320-kbps_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp106step": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:steppd3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp330damage": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp330damage",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "com45reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:com45reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "com15shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:om15shot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "com45shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:com45shot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "leverflip": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:leverflip",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newopen2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newopen2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newopen": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:access_granted",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newlock": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:access_denied",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a7shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:a7fire",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jailbird_inspect": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:jailbird_inspect",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a207save": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:a207save_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "checkpointfull": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:checkpointfull",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sgreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:sgreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "open1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "open2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:open-1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "open3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:open-3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "close1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:close",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "close2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:close-1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "close3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:close-2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "generator_alarm": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:y2meta.com-scp-sl-generator-warn-alarm-sound-_320-kbps_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g34break": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:lazgun_failure",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jailbirdbreak": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:charged_discard",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "elevatordooropen": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:elevatordooropen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "elevatordoorclose": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:elevatordoorclose",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdooropen": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdooropen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdooropen2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdooropen2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdoorclose": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdoorclose",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdoorclose2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdoorclose2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "tesla": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:tesla",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdooropen3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdooropen3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newdoorclose3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newdoorclose3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp2176use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp2176use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp268equip": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp268use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "invisibility_end": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:invisibility_end",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "invisibility_start": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:invisibility_start",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cursed-1-2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:1cursed2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cursed-2-2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:2cursed2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gift_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:gift_open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp2536appear": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:prizeopen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp2536disappear": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp2536disappear",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hollyjolly2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:hollyjolly2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "itsbeginningtofeelalotlike2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:itsbeginningtofeelalotlike2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "onthefirstday2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:onthefirstday2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wewish2536": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:wewish2536",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "announcement_ci": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:announcementci",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "pdbreaking": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:pdbreaking",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "pdshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:pdshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "pdreload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:pdreload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "apdooropen": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:apdooropen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "apdoorclose": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:apdoorclose",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mini_unit_mtf": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:miniwavemtf",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "pdreload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:pdreload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "spottedci": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:spottedci",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain049": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain049",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain079": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain079",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain096": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain096",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain106": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain106",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain939": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain939",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "contain173scpsl": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:contain173scpsl",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "dm_sequence": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:dmsequence",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "amnesiaceffect": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:amnesiaceffect",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "frmg0shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:frmg0shot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "frmg0reload": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:frmg0reload",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "frmg0reload1853": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:frmg0reload1853",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "shot_on_wall1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:concrete-1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "shot_on_wall2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:concrete-2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hcz_bd_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:hczblastdoor_shortopen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "painkiller_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:painkillers_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "decontaminationalarm1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:larm4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hcz_alarm": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:hcz_alarm",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hczblastdoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:hczblastdoor_long_open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hczblastdoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:hczblastdoor_long_close",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127shot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127shot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_4": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_5": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_5",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_6": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_6",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127aftershot_7": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftershot_7",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127missedshot": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127aftermshot",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127idle_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127idle_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127idle_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127idle_2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127idle_3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127idle_3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127idle_4": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127idle_4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scp127idle_5": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:scp127idle_5",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g34see": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:g34seen",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stepmetal": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:stepmetal1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbblastdoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbblastdoorm_open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbblastdoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbblastdoorm_close",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newgate_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newgatem_open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "newgate_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:newgatem_close",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "door_destruct": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:door_destruct",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "reinforceddoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:reinforceddoor_open",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "reinforceddoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:reinforceddoor_close",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cblczdoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cblczdoor_openm",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cblczdoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cblczdoor_closem",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbelevatordoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbelevatordoor_openm",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbelevatordoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbelevatordoor_closem",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbhczdoor_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbhczdoor_openm",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cbhczdoor_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scpfr:cbhczdoor_closem",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

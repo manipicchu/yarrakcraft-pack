@@ -1,0 +1,46 @@
+{
+ "caller": {
+  "subtitle": "subtitles.him.caller",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "him:2025-02-17_18-39-30",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "steps": {
+  "subtitle": "subtitles.him.steps",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "him:steps",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "running": {
+  "subtitle": "subtitles.him.running",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "him:running",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whispers": {
+  "subtitle": "subtitles.him.whispers",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "him:whispers",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

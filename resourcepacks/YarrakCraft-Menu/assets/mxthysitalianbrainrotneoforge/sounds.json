@@ -1,0 +1,35 @@
+{
+ "patapimambient": {
+  "subtitle": "subtitles.patapimambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "mxthysitalianbrainrotneoforge:patapimambient",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sahurambient": {
+  "subtitle": "subtitles.sahurambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "mxthysitalianbrainrotneoforge:sahurambient",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glorboambient": {
+  "subtitle": "subtitles.glorboambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "mxthysitalianbrainrotneoforge:glorboambient",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

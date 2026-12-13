@@ -1,0 +1,78 @@
+{
+ "skinwalker_ambient": {
+  "subtitle": "subtitles.skinwalker_ambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:skinwalker_ambient_1",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "the_skinwalker_hunt:skinwalker_ambient_2",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "the_skinwalker_hunt:skinwalker_ambient_3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "skinwalker_screamer": {
+  "subtitle": "subtitles.skinwalker_screamer",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:skinwalker_screamer",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "chupacabra_ambient": {
+  "subtitle": "subtitles.chupacabra_ambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:chupacabra_ambient",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "alien_ambient": {
+  "subtitle": "subtitles.alien_ambient",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:alien_ambient",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "alien_hurt": {
+  "subtitle": "subtitles.alien_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:alien_hurt",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cursed_villager_roar": {
+  "subtitle": "subtitles.cursed_villager_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_skinwalker_hunt:cursed_villager",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

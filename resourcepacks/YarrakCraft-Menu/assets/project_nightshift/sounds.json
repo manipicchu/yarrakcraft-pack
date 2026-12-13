@@ -1,0 +1,552 @@
+{
+ "fnaf1footsteps": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:anim_fnaf1_footstep5",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf1_footstep4",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf1_footstep3",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf1_footstep2",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf1_footstep1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "freddylaugh": {
+  "subtitle": "subtitles.freddylaugh",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:fnaf-freddys-laugh",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mask": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:mask",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "foxyspotted": {
+  "subtitle": "subtitles.foxyspotted",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:foxyspotted",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "atari_footstep": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:atari_footstep",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "atari_death": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:atari_death",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "atari_hurt": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:atari_hurt",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "follow_me": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:shadowfreddy_followme",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "honk": {
+  "subtitle": "subtitles.honk",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:honk",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "balloon_pop": {
+  "subtitle": "subtitles.balloon_pop",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:balloon_pop",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "balloon_place": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:balloon_place",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "heresjade": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:my_name_is_lapis",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fnaf2footsteps": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:anim_fnaf2_footstep1",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf2_footstep2",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:anim_fnaf2_footstep3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "david": {
+  "subtitle": "subtitles.david",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:david",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "doomsday_ride": {
+  "subtitle": "subtitles.doomsday_ride",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:doomsday_ride_8-bit_final",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "scorched_cranberries": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:scorched_cranberries_special",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gaming": {
+  "subtitle": "subtitles.gaming",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:img_3080",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "no": {
+  "subtitle": "subtitles.no",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:2025-01-11_14-45-30",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "underscore": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:startday",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "lego": {
+  "subtitle": "subtitles.lego",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:lego-breaking",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "toy_freddy_voicelines": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:toy_freddy_overhear",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_freddy_someone",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_freddy_wouldyou",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "toy_footsteps": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:toy_footstep1",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_footstep2",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_footstep3",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_footstep4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "plushie_honk": {
+  "subtitle": "subtitles.plushie_honk",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:party_favors",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "toy_bonnie_voicelines": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:toy_bonnie_ladies_gents",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_bonnie_shiniest",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toy_bonnie_stage",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "franklin_cry": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:franksound",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "its_me": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:thats_him_1",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "toy_chica_voicelines": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:toychi-15-ijust",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toychi-20-didsomeone",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:toychi-36-giggle",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mangle_haywire": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:fnafarmangle_haywire",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "bb_laugh": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:hahaha",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:hello",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:hi",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jumpscare_classic": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:jumpscare",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jumpscare_golden": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:jumpscare2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jumpscarefnaf2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:jumpscarefnaf2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "old_plushie_honk": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_plushie_release_01",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_plushie_release_02",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_plushie_release_03",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_plushie_release_04",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mcm_door_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_door_generic_open_start_01",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_start_02",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_start_03",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_start_04",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mcm_door_close": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_door_generic_open_end_01",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_end_02",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_end_03",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_door_generic_open_end_04",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "foxy_servo_sounds": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_prototype_foxy_01",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_prototype_foxy_02",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_prototype_foxy_03",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "music_box_open": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_van_platform_extend",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "fredbear_pneumatic_mvmt": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "project_nightshift:sfx_welcome_show_generic_pneumatic_mvmt_01",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_welcome_show_generic_pneumatic_mvmt_02",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_welcome_show_generic_pneumatic_mvmt_03",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_welcome_show_generic_pneumatic_mvmt_04",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "project_nightshift:sfx_welcome_show_generic_pneumatic_mvmt_05",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

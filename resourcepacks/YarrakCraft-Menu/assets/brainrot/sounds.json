@@ -1,0 +1,92 @@
+{
+ "thickofit": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:thick_of_it",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "mangophonk": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:mango_phonk",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "six_seven": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:six_seven",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wish_i_knew_phonk": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:wish_i_knew_phonk",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "phantom": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:esdeekid__rico_ace_-_phantom",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "four_raws": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:4_raws",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "century": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:esdeekid_-_century_stwmlde6ve4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "heavenly_sahur": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:heavenly_sahur_tiktok_remix_the_last_sahur",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "tungtungtungsahur": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "brainrot:tungtungsahur",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "ambience": {
+  "subtitle": "subtitles.ambience",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_boy_and_the_bath:ambience1",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "the_boy_and_the_bath:ambience2",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "the_boy_and_the_bath:ambience3",
+    "stream": false,
+    "volume": 0.4
+   },
+   {
+    "name": "the_boy_and_the_bath:ambience4",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

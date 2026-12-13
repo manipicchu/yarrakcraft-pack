@@ -1,14 +1,14 @@
 [Spawning]
 	#You can boost the frequency of the obsessed stalking its targets by increasing this number (4,000 default), or decrease it by lowering it (minimum=0, maximum effect=6000)
-	"Stalk Frequency" = 3000.0
+	"Stalk Frequency" = 1500.0
 	#You can boost the frequency of the original targeting version of the obsessed by increasing this number (2400 default), or decrease it by lowering it (minimum=0, maximum effect=4600)
-	"Natural Targeter Spawnrate" = 2400.0
+	"Natural Targeter Spawnrate" = 1200.0
 	#If a player is not targeted within X seconds of world spawn, targeting will be forced (3600 by default, equivalent to an hour). Set to an extreme high number to effectively disable.
 	"Guaranteed Initial Targeting Time" = 7200.0
 
 [Difficulty]
 	#Minimum 1.0, default 5.0. Controls how many obsessed spawns occur before each time its mood decreases automatically. E.g. with default value of 10.0, every eight times it spawns, it will decrease its mood by 1 point (mood range is -5 to 5).
-	"Obsessed Patience" = 8.0
+	"Obsessed Patience" = 12.0
 
 [Other]
 	#Set to false to disable the initial welcome text shown to players on first world load

@@ -1,0 +1,152 @@
+{
+ "scp-500_sound": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:scp_500_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_from_the_bowl": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:candyfromthebowl",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_eat": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:candy_eat",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_crunch": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:candy_crunch",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "candy_chew": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:candy_chew",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "coffemachine_sound": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:scp294",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "painkillers": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:painkillers_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "using_medkit": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:medkit_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "cola_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:207_use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "anticola_use": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:a207use",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "anticola_save": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:anticola_save",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "charging_hid": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:spinup",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "microhid_fire": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:microfire",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "microhid_stopfire": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:spindown",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "third_candy": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "scp_objects:scp-secret-laboratory-2025.06.14-11-_online-video-cutter.com_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

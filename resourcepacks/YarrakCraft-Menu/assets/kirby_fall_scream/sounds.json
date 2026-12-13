@@ -1,0 +1,13 @@
+{
+ "kirby_fall_scream": {
+  "subtitle": "subtitles.kirby_fall_scream",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "kirby_fall_scream:kirby_fall_scream",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

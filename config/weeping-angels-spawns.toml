@@ -6,18 +6,18 @@
 	#The maximum amount of 'Weeping Angels' that spawn at each spawn attempt
 	# Default: 4
 	# Range: 1 ~ 100
-	maxCount = 2
+	maxCount = 1
 	#The weight of spawn in relation to other mods 'Weeping Angels' will spawn in. Less than 100 = Rarer
 	# Default: 8
 	# Range: > 1
-	spawn_weight = 4
+	spawn_weight = 2
 	#'Weeping Angel' spawn classification
 	#Allowed Values: MONSTER, CREATURE, AMBIENT, AXOLOTLS, UNDERGROUND_WATER_CREATURE, WATER_CREATURE, WATER_AMBIENT, MISC
 	spawnType = "MONSTER"
 	#Natural spawning stops once this many 'Weeping Angels' are already within 'nearby_radius' blocks of the spawn position. 0 = no limit
 	# Default: 6
 	# Range: 0 ~ 1000
-	max_nearby = 3
+	max_nearby = 2
 	#The radius (in blocks) used by 'max_nearby'
 	# Default: 48
 	# Range: 1 ~ 256

@@ -1,0 +1,152 @@
+{
+ "door_knocking_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:door-knocking-175163_1_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "door_knocking_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:door-knocking-angry-88120_1_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "door_knocking_4": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:knocking-on-wooden-door-interior-perspective-102951_1_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "door_knocking_3": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:knocking-on-wooden-door-102930_1_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "spawn_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:spawn_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "spawn_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:spawn_2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "window_knock_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:window_knock_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "window_knock_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:window_knock_2",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "breath": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:breath_1",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "jumpscare": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:jumpscare",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "knife_sharpening_1": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:sharpening-knife-fast-gamemaster-audio-2-2-00-01",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "sharpening_knife_2": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:sharpening-knife-gamemaster-audio-1-00-00",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "riser": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:riser-3-130954",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "knocker_theme": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:knocker",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ },
+ "knocker_stinger": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_knocker:knocker_stinger",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "cavenoise_1": {
+  "subtitle": "sounds.cave_dweller:cavenoise_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:cavenoise_1",
+    "volume": 0.4
+   }
+  ]
+ },
+ "cavenoise_2": {
+  "subtitle": "sound.cave_dweller:cavenoise_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:cavenoise_2",
+    "volume": 0.4
+   }
+  ]
+ },
+ "cavenoise_3": {
+  "subtitle": "sound.cave_dweller:cavenoise_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:cavenoise_3",
+    "volume": 0.4
+   }
+  ]
+ },
+ "cavenoise_4": {
+  "subtitle": "sound.cave_dweller:cavenoise_4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:cavenoise_4",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_step_1": {
+  "subtitle": "sound.cave_dweller:chase_step_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_step_1",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_step_2": {
+  "subtitle": "sound.cave_dweller:chase_step_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_step_2",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_step_3": {
+  "subtitle": "sound.cave_dweller:chase_step_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_step_3",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_step_4": {
+  "subtitle": "sound.cave_dweller:chase_step_4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_step_4",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_1": {
+  "subtitle": "sound.cave_dweller:chase_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_1",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_2": {
+  "subtitle": "sound.cave_dweller:chase_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_2",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_3": {
+  "subtitle": "sound.cave_dweller:chase_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_3",
+    "volume": 0.4
+   }
+  ]
+ },
+ "chase_4": {
+  "subtitle": "sound.cave_dweller:chase_4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:chase_4",
+    "volume": 0.4
+   }
+  ]
+ },
+ "flee_1": {
+  "subtitle": "sound.cave_dweller:flee_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:flee_1",
+    "volume": 0.4
+   }
+  ]
+ },
+ "flee_2": {
+  "subtitle": "sound.cave_dweller:flee_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:flee_2",
+    "volume": 0.4
+   }
+  ]
+ },
+ "disappear": {
+  "subtitle": "sound.cave_dweller:disappear",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:disappear",
+    "volume": 0.4
+   }
+  ]
+ },
+ "spotted": {
+  "subtitle": "sound.cave_dweller:spotted",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:spotted",
+    "volume": 0.4
+   }
+  ]
+ },
+ "dweller_death": {
+  "subtitle": "sound.cave_dweller:dweller_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:dweller_death",
+    "volume": 0.4
+   }
+  ]
+ },
+ "dweller_hurt_1": {
+  "subtitle": "sound.cave_dweller:dweller_hurt_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:dweller_hurt_1",
+    "volume": 0.4
+   }
+  ]
+ },
+ "dweller_hurt_2": {
+  "subtitle": "sound.cave_dweller:dweller_hurt_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:dweller_hurt_2",
+    "volume": 0.4
+   }
+  ]
+ },
+ "dweller_hurt_3": {
+  "subtitle": "sound.cave_dweller:dweller_hurt_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:dweller_hurt_3",
+    "volume": 0.4
+   }
+  ]
+ },
+ "dweller_hurt_4": {
+  "subtitle": "sound.cave_dweller:dweller_hurt_4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "cave_dweller:dweller_hurt_4",
+    "volume": 0.4
+   }
+  ]
+ }
+}

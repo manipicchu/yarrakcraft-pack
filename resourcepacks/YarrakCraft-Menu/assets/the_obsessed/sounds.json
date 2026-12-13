@@ -1,0 +1,642 @@
+{
+ "heartbeats_subtle": {
+  "subtitle": "subtitles.heartbeats_subtle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:heartbeatfinalaiff3",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "silence": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:silence",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:aoohigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ghigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "h_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:hhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "i_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ihigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "m_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:mhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "n_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:nhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "o_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ohigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "q_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:qhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "s_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ssshigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "w_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:whigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "e_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ehigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "u_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:uhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "c_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:chigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "b_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:bhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "y_high_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:yhigh_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "a_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:alow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "b_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:blow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "c_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:clow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "e_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:elow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "g_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:glow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "h_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:hlow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "i_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ilow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "m_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:mlow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "n_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:nlow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "o_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:olow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "q_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:qlow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "s_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:slow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "u_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ulow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "w_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:wlow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "y_low_obs": {
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:ylow_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "attacked_obs": {
+  "subtitle": "subtitles.attacked_obs",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:attackedshriek_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "knocking": {
+  "subtitle": "subtitles.knocking",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:knocking_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "passive_obs": {
+  "subtitle": "subtitles.passive_obs",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:passive_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "rustling_1": {
+  "subtitle": "subtitles.rustling_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:web_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "rustling_2": {
+  "subtitle": "subtitles.rustling_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:websnap_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "shock_sound": {
+  "subtitle": "subtitles.shock_sound",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:scare_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "shock_sound_2": {
+  "subtitle": "subtitles.shock_sound_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:grabscare",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "shock_sound_3": {
+  "subtitle": "subtitles.shock_sound_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:nightmare_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wood_scratch_1": {
+  "subtitle": "subtitles.wood_scratch_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:woodscratch_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wood_scratch_2": {
+  "subtitle": "subtitles.wood_scratch_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:woodscratch2_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wood_scratch_3": {
+  "subtitle": "subtitles.wood_scratch_3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:woodscratch3_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "wood_scratch_4": {
+  "subtitle": "subtitles.wood_scratch_4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:woodscratch4_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glass_scratch_1": {
+  "subtitle": "subtitles.glass_scratch_1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:glassscratch_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "glass_scratch_2": {
+  "subtitle": "subtitles.glass_scratch_2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:glassscratch2_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "angry_screech": {
+  "subtitle": "subtitles.angry_screech",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:enragedscreech_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightmare_scare": {
+  "subtitle": "subtitles.nightmare_scare",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:nightmare_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "unhappy_passive": {
+  "subtitle": "subtitles.unhappy_passive",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:unhappypassive_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "attacked2_obs": {
+  "subtitle": "subtitles.attacked2_obs",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:attackedshriek2_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "death_obs": {
+  "subtitle": "subtitles.death_obs",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:death_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "close_screech": {
+  "subtitle": "subtitles.close_screech",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:closescreech_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "chitter_obs": {
+  "subtitle": "subtitles.chitter_obs",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:chitter_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "skittering": {
+  "subtitle": "subtitles.skittering",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:skittering_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stridulate1": {
+  "subtitle": "subtitles.stridulate1",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:stridulating_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stridulating2": {
+  "subtitle": "subtitles.stridulating2",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:stridulating2_obs_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stridulating3": {
+  "subtitle": "subtitles.stridulating3",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:stridulating3_obs_",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "stridulating4": {
+  "subtitle": "subtitles.stridulating4",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:stridulating4_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "eating": {
+  "subtitle": "subtitles.eating",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:eating_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "spider_run": {
+  "subtitle": "subtitles.spider_run",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:running_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ },
+ "distant_screech": {
+  "subtitle": "subtitles.distant_screech",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "the_obsessed:distantscreech_obs",
+    "stream": false,
+    "volume": 0.4
+   }
+  ]
+ }
+}

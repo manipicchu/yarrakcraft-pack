@@ -1,0 +1,1934 @@
+{
+ "animal_squeak": {
+  "subtitle": "subtitles.bookofdragons.animal_squeak",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/plush/animal_squeak1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/animal_squeak2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/animal_squeak3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/animal_squeak4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/animal_squeak5",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "ball_squeak": {
+  "subtitle": "subtitles.bookofdragons.ball_squeak",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/plush/ball_squeak1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/ball_squeak2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/ball_squeak3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/ball_squeak4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "deadlynadder_curious": {
+  "subtitle": "subtitles.bookofdragons.deadlynadder_curious",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_curious1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_curious2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_curious3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "deadlynadder_growl": {
+  "subtitle": "subtitles.bookofdragons.deadlynadder_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_growl3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "deadlynadder_hurt": {
+  "subtitle": "subtitles.bookofdragons.deadlynadder_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "deadlynadder_idle": {
+  "subtitle": "subtitles.bookofdragons.deadlynadder_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "deadlynadder_roar": {
+  "subtitle": "subtitles.bookofdragons.deadlynadder_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/deadlynadder/deadlynadder_roar",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "dragon_whistle": {
+  "subtitle": "subtitles.bookofdragons.dragon_whistle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:item/dragon_whistle1",
+    "stream": false,
+    "attenuation_distance": 64,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:item/dragon_whistle2",
+    "stream": false,
+    "attenuation_distance": 64,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:item/dragon_whistle3",
+    "stream": false,
+    "attenuation_distance": 64,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:item/dragon_whistle4",
+    "stream": false,
+    "attenuation_distance": 64,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:item/dragon_whistle5",
+    "stream": false,
+    "attenuation_distance": 64,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gronckle_fire": {
+  "subtitle": "subtitles.bookofdragons.gronckle_fire",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/gronckle/gronckle_fire1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "gronckle_idle": {
+  "subtitle": "subtitles.bookofdragons.gronckle_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/gronckle/gronckle_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/gronckle/gronckle_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/gronckle/gronckle_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "heavy_bite": {
+  "subtitle": "subtitles.bookofdragons.heavy_bite",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/generic/heavy_bite1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/heavy_bite2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_approachable": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_approachable",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_approachable1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_approachable2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_breath_end": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_breath_end",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_breath_end",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_breath_loop": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_breath_loop",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_breath_loop",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_breath_start": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_breath_start",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_breath_start",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_death": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_death",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_hurt": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_idle": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_ignition": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_ignition",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_ignition1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_ignition2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_pet": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_pet",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_pet1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_pet2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_roar": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_roar",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_sleep": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_wary_fight": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_wary_fight",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_wary_fight1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_wary_fight2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hideouszippleback_wary_flee": {
+  "subtitle": "subtitles.bookofdragons.hideouszippleback_wary_flee",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_wary_flee1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hideouszippleback/hideouszippleback_wary_flee2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_curious": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_curious",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_curious1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_curious2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_curious3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_death": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_death1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_fight": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_fight",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_fight1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_fight2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_growl": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_growl3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_hurt": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_idle": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_intimidation": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_intimidation",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_intimidation1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_roar": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_roar1",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_sleep": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "hobgobbler_wary": {
+  "subtitle": "subtitles.bookofdragons.hobgobbler_wary",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_wary1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/hobgobbler/hobgobbler_wary2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "large_flap": {
+  "subtitle": "subtitles.bookofdragons.large_flap",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/generic/large_flap1",
+    "stream": false,
+    "attenuation_distance": 36,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/large_flap2",
+    "stream": false,
+    "attenuation_distance": 36,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/large_flap3",
+    "stream": false,
+    "attenuation_distance": 36,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/large_flap4",
+    "stream": false,
+    "attenuation_distance": 36,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/large_flap5",
+    "stream": false,
+    "attenuation_distance": 36,
+    "volume": 0.4
+   }
+  ]
+ },
+ "light_bite": {
+  "subtitle": "subtitles.bookofdragons.light_bite",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/generic/light_bite1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/light_bite2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "medium_flap": {
+  "subtitle": "subtitles.bookofdragons.medium_flap",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/generic/medium_flap1",
+    "stream": false,
+    "attenuation_distance": 30,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/medium_flap2",
+    "stream": false,
+    "attenuation_distance": 30,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/medium_flap3",
+    "stream": false,
+    "attenuation_distance": 30,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/medium_flap4",
+    "stream": false,
+    "attenuation_distance": 30,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/medium_flap5",
+    "stream": false,
+    "attenuation_distance": 30,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_ability_end": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_ability_end",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_ability_end",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_ability_loop": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_ability_loop",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_ability_loop",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_ability_start": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_ability_start",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_ability_start",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_breath_end": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_breath_end",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_breath_end",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_breath_loop": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_breath_loop",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_breath_loop",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_breath_start": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_breath_start",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_breath_start",
+    "stream": false,
+    "preload": true,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_buck": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_buck",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_buck",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_curious": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_curious",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_curious1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_curious2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_curious3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_death": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_death",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_friendly": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_friendly",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly1_1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly2_1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_friendly3_1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_growl": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_growl3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_hurt": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_idle": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_idle4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_idle5",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_passive": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_passive",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_passive1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_passive2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_passive3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_pet": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_pet",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_pet",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_roar": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_roar",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_sleep": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_wary_fight": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_wary_fight",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_wary_fight1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_wary_fight2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "monstrousnightmare_wary_flee": {
+  "subtitle": "subtitles.bookofdragons.monstrousnightmare_wary_flee",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/monstrousnightmare/monstrousnightmare_wary_flee",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_death": {
+  "subtitle": "subtitles.bookofdragons.nightfury_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_death",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_dive_end": {
+  "subtitle": "subtitles.bookofdragons.nightfury_dive_end",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_dive_end",
+    "stream": false,
+    "attenuation_distance": 80,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_dive_loop": {
+  "subtitle": "subtitles.bookofdragons.nightfury_dive_loop",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_dive_loop",
+    "stream": false,
+    "attenuation_distance": 80,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_dive_start": {
+  "subtitle": "subtitles.bookofdragons.nightfury_dive_start",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_dive_start",
+    "stream": false,
+    "attenuation_distance": 80,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_fire": {
+  "subtitle": "subtitles.bookofdragons.nightfury_fire",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_fire1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_growl": {
+  "subtitle": "subtitles.bookofdragons.nightfury_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_growl3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_hurt": {
+  "subtitle": "subtitles.bookofdragons.nightfury_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_idle": {
+  "subtitle": "subtitles.bookofdragons.nightfury_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle5",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_idle6",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_pet": {
+  "subtitle": "subtitles.bookofdragons.nightfury_pet",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_pet",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_roar": {
+  "subtitle": "subtitles.bookofdragons.nightfury_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_roar",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "nightfury_sleep": {
+  "subtitle": "subtitles.bookofdragons.nightfury_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/nightfury/nightfury_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "plush_low_squeak": {
+  "subtitle": "subtitles.bookofdragons.plush_low_squeak",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/plush/plush_low_squeak1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_low_squeak2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_low_squeak3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_low_squeak4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "plush_squeak": {
+  "subtitle": "subtitles.bookofdragons.plush_squeak",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/plush/plush_squeak1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_squeak2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_squeak3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_squeak4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/plush/plush_squeak5",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "rattlestaff_use": {
+  "subtitle": "subtitles.bookofdragons.rattlestaff_use",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:item/rattlestaff_use",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "skrill_fire": {
+  "subtitle": "subtitles.bookofdragons.skrill_fire",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/skrill/skrill_fire1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "small_flap": {
+  "subtitle": "subtitles.bookofdragons.small_flap",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/generic/small_flap1",
+    "stream": false,
+    "attenuation_distance": 24,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/small_flap2",
+    "stream": false,
+    "attenuation_distance": 24,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/small_flap3",
+    "stream": false,
+    "attenuation_distance": 24,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/small_flap4",
+    "stream": false,
+    "attenuation_distance": 24,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/generic/small_flap5",
+    "stream": false,
+    "attenuation_distance": 24,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_approachable": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_approachable",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_approachable",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_call": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_call",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_call1",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_call2",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_call3",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_death": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_death",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_growl": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_hurt": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_idle": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_idle4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_idle5",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_pet": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_pet",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_pet1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_pet2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_roar": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_roar1",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_roar2",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_sting": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_sting",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_sting1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_sting2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "speedstinger_wary_flee": {
+  "subtitle": "subtitles.bookofdragons.speedstinger_wary_flee",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_wary_flee1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/speedstinger/speedstinger_wary_flee2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "terribleterror_hurt": {
+  "subtitle": "subtitles.bookofdragons.terribleterror_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "terribleterror_idle": {
+  "subtitle": "subtitles.bookofdragons.terribleterror_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_idle4",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "terribleterror_sleep": {
+  "subtitle": "subtitles.bookofdragons.terribleterror_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "terribleterror_wary_fight": {
+  "subtitle": "subtitles.bookofdragons.terribleterror_wary_fight",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_fight1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_fight2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_fight3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "terribleterror_wary_flee": {
+  "subtitle": "subtitles.bookofdragons.terribleterror_wary_flee",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_flee1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_flee2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/terribleterror/terribleterror_wary_flee3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_death": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_death",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_death",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_growl": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_growl",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_growl1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_growl2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_hurt": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_hurt",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_hurt1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_hurt2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_hurt3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_roar": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_roar",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_roar",
+    "stream": false,
+    "attenuation_distance": 48,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_sleep": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_sleep",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_sleep1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_sleep2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_sleep3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_idle": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_idle",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_idle1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_idle2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_idle3",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_approachable": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_approachable",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_approachable",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_pet": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_pet",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_pet1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_pet2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ },
+ "whisperingdeath_wary_flee": {
+  "subtitle": "subtitles.bookofdragons.whisperingdeath_wary_flee",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_wary_flee1",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   },
+   {
+    "name": "bookofdragons:entity/whisperingdeath/whisperingdeath_wary_flee2",
+    "stream": false,
+    "attenuation_distance": 20,
+    "volume": 0.4
+   }
+  ]
+ }
+}

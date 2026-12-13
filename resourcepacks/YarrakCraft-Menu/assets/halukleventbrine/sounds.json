@@ -1,0 +1,13 @@
+{
+ "elfida_bass": {
+  "subtitle": "subtitle.halukleventbrine.elfida_bass",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "halukleventbrine:elfida_bass",
+    "stream": true,
+    "volume": 0.4
+   }
+  ]
+ }
+}

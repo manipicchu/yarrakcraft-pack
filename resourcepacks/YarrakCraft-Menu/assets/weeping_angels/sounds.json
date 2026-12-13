@@ -1,0 +1,132 @@
+{
+ "angel_mocking": {
+  "subtitle": "subtitle.weeping_angels.angel_mocking",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:angel_mocking",
+    "volume": 0.4
+   }
+  ]
+ },
+ "blow": {
+  "subtitle": "subtitle.weeping_angels.blow",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:blow",
+    "volume": 0.4
+   }
+  ]
+ },
+ "catacomb": {
+  "subtitle": "subtitle.weeping_angels.catacomb",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:catacomb",
+    "volume": 0.4
+   }
+  ]
+ },
+ "crumbling": {
+  "subtitle": "subtitle.weeping_angels.crumbling",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:crumbling",
+    "volume": 0.4
+   }
+  ]
+ },
+ "ding": {
+  "subtitle": "subtitle.weeping_angels.ding",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:ding",
+    "volume": 0.4
+   }
+  ]
+ },
+ "disc_sally": {
+  "subtitle": "subtitle.weeping_angels.disc_sally",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:disc_sally",
+    "volume": 0.4
+   }
+  ]
+ },
+ "disc_time_prevails": {
+  "subtitle": "subtitle.weeping_angels.disc_time_prevails",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:disc_time_prevails",
+    "volume": 0.4
+   }
+  ]
+ },
+ "knock": {
+  "subtitle": "subtitle.weeping_angels.knock",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:knock",
+    "volume": 0.4
+   }
+  ]
+ },
+ "locked": {
+  "subtitle": "subtitle.weeping_angels.locked",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:locked",
+    "volume": 0.4
+   }
+  ]
+ },
+ "neck_snap": {
+  "subtitle": "subtitle.weeping_angels.neck_snap",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:neck_snap",
+    "volume": 0.4
+   }
+  ]
+ },
+ "projector": {
+  "subtitle": "subtitle.weeping_angels.projector",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:projector",
+    "volume": 0.4
+   }
+  ]
+ },
+ "tardis_takeoff": {
+  "subtitle": "subtitle.weeping_angels.tardis_takeoff",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:tardis_takeoff",
+    "volume": 0.4
+   }
+  ]
+ },
+ "teleport": {
+  "subtitle": "subtitle.weeping_angels.teleport",
+  "replace": true,
+  "sounds": [
+   {
+    "name": "weeping_angels:teleport",
+    "volume": 0.4
+   }
+  ]
+ }
+}

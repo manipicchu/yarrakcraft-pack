@@ -2,27 +2,27 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/cave_dweller/server_config.toml"
-hash = "e9e6501094f5b73e4560793ec3ebce18148426bf51e3f81457fb9a3b05570029"
+hash = "36e278786292f5a4c915fda44adc410d1e7116de341813d9b8bdb18fe721c0d2"
 
 [[files]]
 file = "config/hollow-reborn.json"
-hash = "c851fb0dc7a4870b7083907b87c1ee7bc3efdca0a208a0a538935a3b5fad6fe2"
+hash = "84c74979bd9aefa9be16feda9f683016c189b62f531960937e9bed1bf82288fe"
 
 [[files]]
 file = "config/knocker.toml"
-hash = "c51f01eaccb6564f074975569e95fb862adb11bb3d52c6abb5782bb420ae50f5"
+hash = "1ae7d1c35282d0adce5d0c29c363f5f4ed2b1498e391efdea1e71bdc96a5c744"
 
 [[files]]
 file = "config/obsessed_configurations.toml"
-hash = "13e63737f9c3ae82b144521c3dfcf27446941b7eebd1c276759c4ce203383bfa"
+hash = "645112361a9b67f8b6978972b2eb5bc894453713d15dcbedf0279f106d5804d4"
 
 [[files]]
 file = "config/The Boy And The Bath spawnrate.toml"
-hash = "b7e27b8716f73fb725cb34ef4cf3e65555e3b4d67e6afd5416b63b79af17e115"
+hash = "f51ef4725d04832c9fef93819d3d75885489b0a01f74ac7c4d5635d24eb7c639"
 
 [[files]]
 file = "config/weeping-angels-spawns.toml"
-hash = "87a4e54694494e8d551f7cab4108e2ea1c0dc686f3ffddb1d4c33cbbc5c96d37"
+hash = "c01a32c13bcd0cdb3f4e0b797ed1cf792610fc7f8caea6fe316635e0ab245d69"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
@@ -153,6 +153,10 @@ metafile = true
 file = "mods/gravestone-mod.pw.toml"
 hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
+
+[[files]]
+file = "mods/halukleventbrine-1.0.0.jar"
+hash = "952d2ae1af01222f8a78e78f7c0cfc469b1df10b8ac139116db6f4d59e237bda"
 
 [[files]]
 file = "mods/handcrafted.pw.toml"
@@ -435,6 +439,34 @@ hash = "513dd9ff2668aaa37677424fd241c5bd2ac1705d6cc41a2d6732885d03a29813"
 preserve = true
 
 [[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/bookofdragons/sounds.json"
+hash = "ce941c2b96150547a65ac4ab0992bfb81351ddb26a5d66b143e1ec042eaa39a3"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/brainrot/sounds.json"
+hash = "0708654f152f9610c99bd6968e74020264341fb371841c33485a22ac222f77cf"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/cave_dweller/sounds.json"
+hash = "5c555ccf4adfec233ad08aa3787029ed41a898888e85f6a06c03a9a032b095ac"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/halukleventbrine/sounds.json"
+hash = "9d131c6fbcc84b000479770e69126ee009e1a0e0dcacabfcc7148ba29349db12"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/him/sounds.json"
+hash = "c5168a5417321e12533c2c8d7a5158a7f990d64f782eebeff0baaa3884dfdae1"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/hollowsteve/sounds.json"
+hash = "378a6e9c4c4c2f89d78920ac10268a1af306c7f36cacf641d4777ec26267e82c"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/kirby_fall_scream/sounds.json"
+hash = "ac8add9bc382b10435f3af85cbdbc1c3151ecdb55109aa72cd4dc3b451dee744"
+
+[[files]]
 file = "resourcepacks/YarrakCraft-Menu/assets/minecraft/lang/en_us.json"
 hash = "9e88aef20867340969055c1a6b96fdc734be3eea4475d10d48583bf8d179f911"
 
@@ -469,6 +501,42 @@ hash = "e9a784745ebf89629e1c21d7f23e94e1d3fe8bd62a6aa9cd691dc4f8986ac293"
 [[files]]
 file = "resourcepacks/YarrakCraft-Menu/assets/minecraft/textures/gui/title/minecraft.png"
 hash = "3d6371ccd1b104dc33b73ec13aa0706119a581e3e73545b98585775ab89d1fab"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/mxthysitalianbrainrotneoforge/sounds.json"
+hash = "bce422a3b327a40f4fbbcc74df2d9f39f3d18cdc698872fbef0a588dd516cf91"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/project_nightshift/sounds.json"
+hash = "724d39721a89e666cc9bad4e49712f33095fe9eb2a852225aedef59bd0bef491"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/scp_objects/sounds.json"
+hash = "241c1ff9465842c9d4a1b2ca406e807ea2aefb856127ab5eaccb74a0ef8e43fc"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/scpfr/sounds.json"
+hash = "ea322dbfa7bd833ec28c02bf6a3510f16004106d292306ab5b05885e3db575f7"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/the_boy_and_the_bath/sounds.json"
+hash = "14a2ee6c7c2794a921df894cb40168012f7d5c7ab4d06a532022ac19e80fc952"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/the_knocker/sounds.json"
+hash = "4d7d9343e4801f99eebe00f5e50d085f42303fb6c974d51c77f97535ffd0d5d4"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/the_obsessed/sounds.json"
+hash = "4c35719562c8d13e64ab18903ed8b2d8f0f7196d20c8085e64cf72d72a1e80ec"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/the_skinwalker_hunt/sounds.json"
+hash = "72b1fcc6d0b938ab4f448687d7667071a637d82ce74c6027306c65974ef270ca"
+
+[[files]]
+file = "resourcepacks/YarrakCraft-Menu/assets/weeping_angels/sounds.json"
+hash = "3db72535e53d0cd132417b591a078b98629dbd51016ff93d9e8cbe0015fce20c"
 
 [[files]]
 file = "resourcepacks/YarrakCraft-Menu/CREDITS.txt"
