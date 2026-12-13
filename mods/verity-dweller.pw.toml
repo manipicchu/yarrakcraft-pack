@@ -1,0 +1,13 @@
+name = "Verity Dweller"
+filename = "verity_dweller-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eZW2ZX0U/versions/ukQgd5p7/verity_dweller-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "2c84c41d73a70b5e8a7dad9025c86604fd0906ea9321edbd74d39e5d8213bd18bd2997d16125c014005e0fb4b41b6184c118897013ee973d9d1c27ab7b400202"
+
+[update]
+[update.modrinth]
+mod-id = "eZW2ZX0U"
+version = "ukQgd5p7"

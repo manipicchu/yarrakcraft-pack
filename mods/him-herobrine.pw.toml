@@ -1,0 +1,13 @@
+name = "Him - Herobrine"
+filename = "him-3.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wClrSuYn/versions/kz6hdFIe/him-3.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "d9c9f1287019ee5cdfb2596ab51650a84d74c660a8a428be6adf013d3de0ed44f0f6f4696071991e1baa04ba0bbf4cef2514ec0d1eb2f59a805d9387712fe15c"
+
+[update]
+[update.modrinth]
+mod-id = "wClrSuYn"
+version = "kz6hdFIe"

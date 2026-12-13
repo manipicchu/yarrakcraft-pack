@@ -1,0 +1,13 @@
+name = "Chainsaw Man: DevilCraft"
+filename = "csmod-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vPUZrFT7/versions/M69u9fzD/csmod-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "c87eb8e4015682bdf03bc990f4c80f78b65071ca93cff76b7d5c9342bef638a2a0f8f2f32a5de6561f95db169deb60df3da115e7bc8bb6fce6e0e74834367c3a"
+
+[update]
+[update.modrinth]
+mod-id = "vPUZrFT7"
+version = "M69u9fzD"

@@ -1,0 +1,13 @@
+name = "Chainsaw Man Paintings"
+filename = "chainsaw_man_paintings-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IVIsCnCg/versions/KEZ82215/chainsaw_man_paintings-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "dbbd838c723c687a1097a275042b1a85f9a922c16b20aed8a7945ab477aa0212d4557ade5709923118624d3395c6160c1e6d97b69896dbf07a88f9ee24f85b72"
+
+[update]
+[update.modrinth]
+mod-id = "IVIsCnCg"
+version = "KEZ82215"

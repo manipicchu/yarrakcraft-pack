@@ -1,0 +1,13 @@
+name = "Pure Brainrot"
+filename = "brainrotUpdated6-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tAfmyK1G/versions/JTJQKEzu/brainrotUpdated6-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "9150f7f2149f1cb51f9d49a57c24e22b4b5190d50deb827beeb5b22dc9847356e13b77019afa768e57d0298aa04370ac84fef8452b9b22794c25f5922559eb83"
+
+[update]
+[update.modrinth]
+mod-id = "tAfmyK1G"
+version = "JTJQKEzu"

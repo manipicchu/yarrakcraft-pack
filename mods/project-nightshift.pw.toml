@@ -1,0 +1,13 @@
+name = "FNAF - PROJECT: NIGHTSHIFT"
+filename = "project_nightshift-2.1.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BHUB9hS4/versions/5WYsanqF/project_nightshift-2.1.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "01e98cb3ca206b745c50a247472178c26382d604768e92e9224b9b492336ccfcd8748764d2eaebe230f46d9cdd9a0d62675fbdb1a0e58071a86b7c5db643f60a"
+
+[update]
+[update.modrinth]
+mod-id = "BHUB9hS4"
+version = "5WYsanqF"

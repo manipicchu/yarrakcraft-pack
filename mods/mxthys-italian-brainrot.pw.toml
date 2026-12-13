@@ -1,0 +1,13 @@
+name = "Mxthy's ITALIAN BRAINROT"
+filename = "mxthysitalianbrainrotneoforge-1.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u8cX5Zlv/versions/ZXqwJ8wn/mxthysitalianbrainrotneoforge-1.2-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "b2e861064dc07ed7cfc003eb8493b77da712eac98f14b5409d806e19f023c59e96031e3490707d88bad3185ddaa0090588eec1b9ac64baaac3e461e1bedd173a"
+
+[update]
+[update.modrinth]
+mod-id = "u8cX5Zlv"
+version = "ZXqwJ8wn"

@@ -1,0 +1,12 @@
+name = "YarrakCraft"
+version = "1.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "99c9debffd067d9209705ba11376e143aa749ba920fa73a375f01e456a2340a9"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

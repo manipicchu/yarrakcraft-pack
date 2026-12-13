@@ -1,0 +1,13 @@
+name = "Kirby Fall Meme Scream"
+filename = "kirby_fall_scream-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KIJc2GcZ/versions/KuCxVTfa/kirby_fall_scream-1.0.1.jar"
+hash-format = "sha512"
+hash = "39cdbe615884ae0a5b9ed62e64f7ccbcbfa126ae4686055e2f279fef52b66b2a951dcbfaf8430c0813b5bf0df58ecb1a3509bd4415c5730f888368c1ac4630f5"
+
+[update]
+[update.modrinth]
+mod-id = "KIJc2GcZ"
+version = "KuCxVTfa"

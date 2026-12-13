@@ -1,0 +1,13 @@
+name = "Scp Objects"
+filename = "scp_objects-1.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UywkzehS/versions/OlAf3MXN/scp_objects-1.1.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "4f1f68ba98962319277d47fa1cd87ab0f8dc79314eaabac6bf95e9ccbbe855c15343509013f46e7b2e42355574db89f95cf5734aeeb5fe05a7c346baaaa6f4b7"
+
+[update]
+[update.modrinth]
+mod-id = "UywkzehS"
+version = "OlAf3MXN"

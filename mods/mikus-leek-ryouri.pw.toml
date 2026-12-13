@@ -1,0 +1,13 @@
+name = "Miku's Leek Ryouri"
+filename = "mikusleekryouri-1.0.0-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6GRCEOq/versions/yjszdj6S/mikusleekryouri-1.0.0-neoforge%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "b295472284d4d134c3ea7788577bfa08f59ad1b4fe3ea164026564ff4850ca916564bc06d9591f8b64770fc3ca64defb87e6469e73e78848a8401a71820a2675"
+
+[update]
+[update.modrinth]
+mod-id = "u6GRCEOq"
+version = "yjszdj6S"

@@ -1,0 +1,21 @@
+{
+  "entity.minecraft.creeper": "Patlayan Ahmet",
+  "entity.minecraft.zombie": "Pazartesi Sabahı",
+  "entity.minecraft.skeleton": "Kemik Kemal",
+  "entity.minecraft.enderman": "Uzun Adam",
+  "entity.minecraft.villager": "Esnaf",
+  "entity.minecraft.chicken": "Tavuk Döner (Canlı)",
+  "entity.minecraft.pig": "Domuz (Helal Değil)",
+  "item.minecraft.cookie": "Annemin Kurabiyesi",
+  "item.minecraft.diamond": "Kömür (Şaka, Elmas)",
+  "item.minecraft.bread": "Somun",
+  "item.minecraft.rotten_flesh": "Okul Kantini Köftesi",
+  "block.minecraft.bed": "Erken Yatanlar İçin",
+  "menu.quit": "Kaçıyom Ben",
+  "menu.singleplayer": "Tek Başına (Arkadaşsız)",
+  "menu.multiplayer": "Arkadaşlarla Rezil Ol",
+  "deathScreen.title": "Öldün Kardeşim",
+  "deathScreen.respawn": "Bir Daha Dene",
+  "death.attack.fall": "%1$s yere çakıldı (Kirby gibi)",
+  "death.attack.explosion.player": "%1$s, %2$s tarafından patlatıldı"
+}

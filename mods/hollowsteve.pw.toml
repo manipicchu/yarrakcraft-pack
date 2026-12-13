@@ -1,0 +1,13 @@
+name = "Hollow Steve [HORROR]"
+filename = "hollow-steve-1.21.1-neoforge-4.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rfgvBkts/versions/fPbSX0hP/hollow-steve-1.21.1-neoforge-4.1.0.jar"
+hash-format = "sha512"
+hash = "3d5bf2aca79e6daad52f95b28d8f0e87c4a58fb01c172264876a8bc34c8947320ec1df52ab0e91c4b992f24e83ee314b9c8f297fa2bdc0bc5296c3d1d0053241"
+
+[update]
+[update.modrinth]
+mod-id = "rfgvBkts"
+version = "fPbSX0hP"

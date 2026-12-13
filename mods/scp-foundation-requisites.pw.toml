@@ -1,0 +1,13 @@
+name = "SCP: Foundation Requisites"
+filename = "SCP Foundation Requisites 4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XWxnCMZK/versions/zwT4u8Li/SCP%20Foundation%20Requisites%204.0.jar"
+hash-format = "sha512"
+hash = "7b99d304c4eb81b988f5cd9db4465c8b0e272482a9ea185e91ef15de9b9bc4d2037a06b97d7981f74d594a139fc41d86ffe512545c76a9adbd6faa2fe5b0b124"
+
+[update]
+[update.modrinth]
+mod-id = "XWxnCMZK"
+version = "zwT4u8Li"

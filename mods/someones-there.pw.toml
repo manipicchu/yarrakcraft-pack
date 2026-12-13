@@ -1,0 +1,13 @@
+name = "Someone's There"
+filename = "phantomsteps-1.1.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LOk00nKX/versions/Fpo4j33X/phantomsteps-1.1.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b659463e843b5881a704147fee6495571376945e04d39f67c8601df77cc2ad3bd56088c0f5260c0ad8a9734d794c378d784919956d934e69410ddf9128e61819"
+
+[update]
+[update.modrinth]
+mod-id = "LOk00nKX"
+version = "Fpo4j33X"
